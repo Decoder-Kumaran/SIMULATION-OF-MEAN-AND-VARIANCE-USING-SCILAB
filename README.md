@@ -24,8 +24,15 @@ mean and variance of the computed function values.
  Verify the generated results
 # CALCULATION 
 
+<img width="1089" height="1280" alt="image" src="https://github.com/user-attachments/assets/6520894c-f4c8-4d30-a2a9-721926a66bd6" />
 
-# TABULATION 
+# TABULATION
 
+<img width="1066" height="1280" alt="image" src="https://github.com/user-attachments/assets/d4193249-b368-4a8e-9b7d-0c6ca17c2180" />
+
+# SIMULATION OUTPUT
+
+<img width="1152" height="1280" alt="image" src="https://github.com/user-attachments/assets/1f86d24d-0b96-4876-bb8f-194d54099229" />
 
 # RESULT 
+Thus, the simulation and verification of mean, variance and cross-correlation were successfully done using SciLab.
